@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Accelerator Radar: what is new</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<description>Changes since each source&apos;s previous load (YC 2026-12-05 compared with 2026-12-04; speedrun 2026-12-02 compared with 2026-11-28; Techstars 2026-12-05 compared with 2026-12-04). Public directory data only.</description>
+<language>en</language>
+<lastBuildDate>Sat, 05 Dec 2026 15:15:02 GMT</lastBuildDate>
+<atom:link href="https://lcodin.github.io/Accelerator-Radar/new/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Acquired: Woz (YC W25)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=1866</link>
+<guid isPermaLink="false">radar:status:619</guid>
+<pubDate>Sat, 05 Dec 2026 15:15:09 GMT</pubDate>
+</item>
+<item>
+<title>Shut down: Promi (YC S24)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=1496</link>
+<guid isPermaLink="false">radar:status:618</guid>
+<pubDate>Sat, 05 Dec 2026 15:15:09 GMT</pubDate>
+</item>
+<item>
+<title>Shut down: Serra (YC S23)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=984</link>
+<guid isPermaLink="false">radar:status:617</guid>
+<pubDate>Sat, 05 Dec 2026 15:15:09 GMT</pubDate>
+</item>
+<item>
+<title>Acquired: Rutter (YC S19)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=9699</link>
+<guid isPermaLink="false">radar:status:616</guid>
+<pubDate>Sat, 05 Dec 2026 15:15:09 GMT</pubDate>
+</item>
+<item>
+<title>Acquired: Pierre (YC W23)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=903</link>
+<guid isPermaLink="false">radar:status:613</guid>
+<pubDate>Sat, 05 Dec 2026 15:15:09 GMT</pubDate>
+</item>
+<item>
+<title>Acquired: Marr Labs (YC W24)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=1385</link>
+<guid isPermaLink="false">radar:status:610</guid>
+<pubDate>Sat, 05 Dec 2026 15:15:09 GMT</pubDate>
+</item>
+<item>
+<title>Acquired: Cerebrium (YC W22)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=135</link>
+<guid isPermaLink="false">radar:status:609</guid>
+<pubDate>Sat, 05 Dec 2026 15:15:09 GMT</pubDate>
+</item>
+<item>
+<title>Acquired: autone (YC S22)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=593</link>
+<guid isPermaLink="false">radar:status:608</guid>
+<pubDate>Sat, 05 Dec 2026 15:15:09 GMT</pubDate>
+</item>
+<item>
+<title>Acquired: PickTrace (YC S15)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=9171</link>
+<guid isPermaLink="false">radar:status:605</guid>
+<pubDate>Fri, 04 Dec 2026 06:40:01 GMT</pubDate>
+</item>
+<item>
+<title>Exited: Myna (Techstars Anywhere 2024)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=3409</link>
+<guid isPermaLink="false">radar:status:602</guid>
+<pubDate>Fri, 04 Dec 2026 06:40:01 GMT</pubDate>
+</item>
+<item>
+<title>Acquired: HUBUC (YC W21)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=11698</link>
+<guid isPermaLink="false">radar:status:599</guid>
+<pubDate>Fri, 04 Dec 2026 06:40:01 GMT</pubDate>
+</item>
+<item>
+<title>Exited: Hilltop (Techstars Washington DC (J.P. Morgan) 2024)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=5456</link>
+<guid isPermaLink="false">radar:status:598</guid>
+<pubDate>Fri, 04 Dec 2026 06:40:01 GMT</pubDate>
+</item>
+<item>
+<title>Shut down: Firebender (YC W24)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=1247</link>
+<guid isPermaLink="false">radar:status:596</guid>
+<pubDate>Fri, 04 Dec 2026 06:40:01 GMT</pubDate>
+</item>
+<item>
+<title>Shut down: EdgeTrace (YC W24)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=1286</link>
+<guid isPermaLink="false">radar:status:595</guid>
+<pubDate>Fri, 04 Dec 2026 06:40:01 GMT</pubDate>
+</item>
+<item>
+<title>Acquired: cubic (YC X25)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=1911</link>
+<guid isPermaLink="false">radar:status:594</guid>
+<pubDate>Fri, 04 Dec 2026 06:40:01 GMT</pubDate>
+</item>
+<item>
+<title>YC Fall 2026: 3 companies added, 2 AI infra &amp; developer tools, 1 B2B software &amp; vertical AI, 3 unreviewed (keyword guess)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies?batch=15</link>
+<guid isPermaLink="false">radar:batch:15:2026-12-05</guid>
+<pubDate>Sat, 05 Dec 2026 15:15:02 GMT</pubDate>
+</item>
+<item>
+<title>Techstars Space 2026: 1 company added, 1 Spacetech, 1 unreviewed (keyword guess)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies?batch=155</link>
+<guid isPermaLink="false">radar:batch:155:2026-12-05</guid>
+<pubDate>Sat, 05 Dec 2026 15:15:02 GMT</pubDate>
+</item>
+<item>
+<title>YC Winter 2013: 1 company added, 1 Consumer, 1 unreviewed (keyword guess)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies?batch=498</link>
+<guid isPermaLink="false">radar:batch:498:2026-12-05</guid>
+<pubDate>Sat, 05 Dec 2026 15:15:02 GMT</pubDate>
+</item>
+<item>
+<title>Sector move: down 27 points in Consumer (speedrun SR007), 8% of 79 labelled companies vs 34% of 192 in the previous 4 batches (first seen, not yet confirmed)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<guid isPermaLink="false">radar:move:201:consumer</guid>
+<pubDate>Sat, 05 Dec 2026 15:15:02 GMT</pubDate>
+</item>
+<item>
+<title>Sector move: up 14 points in AI infra &amp; developer tools (speedrun SR007), 28% of 79 labelled companies vs 14% of 192 in the previous 4 batches (first seen, not yet confirmed)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<guid isPermaLink="false">radar:move:201:ai_infra</guid>
+<pubDate>Sat, 05 Dec 2026 15:15:02 GMT</pubDate>
+</item>
+<item>
+<title>Sector move: down 10 points in B2B software &amp; vertical AI (YC F26), 24% of 243 labelled companies vs 35% of 784 in the previous 4 batches (first seen, not yet confirmed)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<guid isPermaLink="false">radar:move:15:b2b_saas</guid>
+<pubDate>Sat, 05 Dec 2026 15:15:02 GMT</pubDate>
+</item>
+</channel>
+</rss>
