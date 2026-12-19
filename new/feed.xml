@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Accelerator Radar: what is new</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<description>Changes since each source&apos;s previous load (YC 2026-12-19 compared with 2026-12-18; speedrun 2026-12-19 compared with 2026-12-17; Techstars 2026-12-19 compared with 2026-12-18). Public directory data only.</description>
+<language>en</language>
+<lastBuildDate>Sat, 19 Dec 2026 11:30:46 GMT</lastBuildDate>
+<atom:link href="https://lcodin.github.io/Accelerator-Radar/new/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Shut down: Skyscrape (YC S17)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=9413</link>
+<guid isPermaLink="false">radar:status:695</guid>
+<pubDate>Sat, 19 Dec 2026 11:30:47 GMT</pubDate>
+</item>
+<item>
+<title>Shut down: Ravn (YC W19)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=11289</link>
+<guid isPermaLink="false">radar:status:694</guid>
+<pubDate>Sat, 19 Dec 2026 11:30:47 GMT</pubDate>
+</item>
+<item>
+<title>Acquired: Guac (YC S23)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=1026</link>
+<guid isPermaLink="false">radar:status:693</guid>
+<pubDate>Sat, 19 Dec 2026 11:30:47 GMT</pubDate>
+</item>
+<item>
+<title>Shut down: Archon (YC W25)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=1857</link>
+<guid isPermaLink="false">radar:status:691</guid>
+<pubDate>Sat, 19 Dec 2026 11:30:47 GMT</pubDate>
+</item>
+<item>
+<title>Exited: Sirius Education (Techstars Miami (J.P. Morgan) 2023)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=4496</link>
+<guid isPermaLink="false">radar:status:689</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:38 GMT</pubDate>
+</item>
+<item>
+<title>Shut down: Indee Labs (YC W17)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=10927</link>
+<guid isPermaLink="false">radar:status:684</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:38 GMT</pubDate>
+</item>
+<item>
+<title>Shut down: Creizer (YC W22)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies/view/?id=146</link>
+<guid isPermaLink="false">radar:status:683</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:38 GMT</pubDate>
+</item>
+<item>
+<title>YC Summer 2015: 1 company added, 1 Deeptech, 1 unreviewed (keyword guess)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies?batch=484</link>
+<guid isPermaLink="false">radar:batch:484:2026-12-19</guid>
+<pubDate>Sat, 19 Dec 2026 11:30:46 GMT</pubDate>
+</item>
+<item>
+<title>YC Winter 2026: 1 company added, 1 Other, 1 unreviewed (keyword guess)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies?batch=7</link>
+<guid isPermaLink="false">radar:batch:7:2026-12-19</guid>
+<pubDate>Sat, 19 Dec 2026 11:30:46 GMT</pubDate>
+</item>
+<item>
+<title>YC Winter 2027: 1 company added, 1 Fintech, 1 unreviewed (keyword guess)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies?batch=16</link>
+<guid isPermaLink="false">radar:batch:16:2026-12-19</guid>
+<pubDate>Sat, 19 Dec 2026 11:30:46 GMT</pubDate>
+</item>
+<item>
+<title>Sector move: down 27 points in Consumer (speedrun SR007), 8% of 79 labelled companies vs 34% of 192 in the previous 4 batches (first seen, not yet confirmed)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<guid isPermaLink="false">radar:move:201:consumer</guid>
+<pubDate>Sat, 19 Dec 2026 11:30:46 GMT</pubDate>
+</item>
+<item>
+<title>Sector move: up 14 points in AI infra &amp; developer tools (speedrun SR007), 28% of 79 labelled companies vs 14% of 192 in the previous 4 batches (first seen, not yet confirmed)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<guid isPermaLink="false">radar:move:201:ai_infra</guid>
+<pubDate>Sat, 19 Dec 2026 11:30:46 GMT</pubDate>
+</item>
+<item>
+<title>Sector move: down 10 points in B2B software &amp; vertical AI (YC F26), 24% of 244 labelled companies vs 35% of 792 in the previous 4 batches (first seen, not yet confirmed)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<guid isPermaLink="false">radar:move:15:b2b_saas</guid>
+<pubDate>Sat, 19 Dec 2026 11:30:46 GMT</pubDate>
+</item>
+</channel>
+</rss>
