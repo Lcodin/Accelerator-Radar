@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Accelerator Radar: what is new</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<description>Changes since each source&apos;s previous load (YC 2026-12-26 compared with 2026-12-25; speedrun 2026-12-21 compared with 2026-12-19; Techstars 2026-12-25 compared with 2026-12-23). Public directory data only.</description>
+<language>en</language>
+<lastBuildDate>Sat, 26 Dec 2026 12:28:19 GMT</lastBuildDate>
+<atom:link href="https://lcodin.github.io/Accelerator-Radar/new/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Sector move: down 27 points in Consumer (speedrun SR007), 8% of 79 labelled companies vs 34% of 192 in the previous 4 batches (first seen, not yet confirmed)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<guid isPermaLink="false">radar:move:201:consumer</guid>
+<pubDate>Sat, 26 Dec 2026 12:28:19 GMT</pubDate>
+</item>
+<item>
+<title>Sector move: up 14 points in AI infra &amp; developer tools (speedrun SR007), 28% of 79 labelled companies vs 14% of 192 in the previous 4 batches (first seen, not yet confirmed)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<guid isPermaLink="false">radar:move:201:ai_infra</guid>
+<pubDate>Sat, 26 Dec 2026 12:28:19 GMT</pubDate>
+</item>
+<item>
+<title>Sector move: down 10 points in B2B software &amp; vertical AI (YC F26), 24% of 244 labelled companies vs 34% of 795 in the previous 4 batches (first seen, not yet confirmed)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<guid isPermaLink="false">radar:move:15:b2b_saas</guid>
+<pubDate>Sat, 26 Dec 2026 12:28:19 GMT</pubDate>
+</item>
+</channel>
+</rss>
