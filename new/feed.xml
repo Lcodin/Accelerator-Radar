@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Accelerator Radar: what is new</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<description>Changes since each source&apos;s previous load (YC 2027-01-01 compared with 2026-12-31; speedrun 2026-12-21 compared with 2026-12-19; Techstars 2026-12-31 compared with 2026-12-30). Public directory data only.</description>
+<language>en</language>
+<lastBuildDate>Fri, 01 Jan 2027 14:31:35 GMT</lastBuildDate>
+<atom:link href="https://lcodin.github.io/Accelerator-Radar/new/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>YC Winter 2027: 1 company added, 1 Fintech, 1 unreviewed (keyword guess)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/companies?batch=16</link>
+<guid isPermaLink="false">radar:batch:16:2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 14:31:35 GMT</pubDate>
+</item>
+<item>
+<title>Sector move: down 27 points in Consumer (speedrun SR007), 8% of 79 labelled companies vs 34% of 192 in the previous 4 batches (first seen, not yet confirmed)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<guid isPermaLink="false">radar:move:201:consumer</guid>
+<pubDate>Fri, 01 Jan 2027 14:31:35 GMT</pubDate>
+</item>
+<item>
+<title>Sector move: up 14 points in AI infra &amp; developer tools (speedrun SR007), 28% of 79 labelled companies vs 14% of 192 in the previous 4 batches (first seen, not yet confirmed)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<guid isPermaLink="false">radar:move:201:ai_infra</guid>
+<pubDate>Fri, 01 Jan 2027 14:31:35 GMT</pubDate>
+</item>
+<item>
+<title>Sector move: down 10 points in B2B software &amp; vertical AI (YC F26), 24% of 245 labelled companies vs 34% of 797 in the previous 4 batches (first seen, not yet confirmed)</title>
+<link>https://lcodin.github.io/Accelerator-Radar/#sector-moves</link>
+<guid isPermaLink="false">radar:move:15:b2b_saas</guid>
+<pubDate>Fri, 01 Jan 2027 14:31:35 GMT</pubDate>
+</item>
+</channel>
+</rss>
